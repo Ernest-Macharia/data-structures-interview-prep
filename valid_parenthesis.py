@@ -1,3 +1,4 @@
+# Data Structure: Stack (List used as stack)
 def is_valid(s):
     stack = []
     mapping = {')':'(', '}':'{', ']':'['}
@@ -10,3 +11,6 @@ def is_valid(s):
     return not stack
 
 print(is_valid("()"))
+
+# Why: Stack tracks open brackets in LIFO order.
+# Time: O(n), Space: O(n)

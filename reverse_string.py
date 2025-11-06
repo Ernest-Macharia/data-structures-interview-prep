@@ -1,3 +1,4 @@
+# List (for in-place swap)
 def reverse_string(s):
     s = list(s)
     left, right = 0, len(s) -1
@@ -8,3 +9,5 @@ def reverse_string(s):
     return "".join(s)
 
 print(reverse_string("olleh"))
+# Why: Lists are mutable — strings are not.
+# Time: O(n), Space: O(1)

@@ -1,3 +1,4 @@
+#Data Structure: Linked List
 class ListNode:
     def __init__(self, val=0, next=None):
         self.val = val
@@ -16,4 +17,6 @@ class ListNode:
         tail.next = l1 or l2
         return dummy.next
 
-    
+    print(merge_lists([1,2,4], [1,3,4]))
+#Why: Linked list merging uses pointers, no extra space.
+ #Time: O(m+n), Space: O(1)

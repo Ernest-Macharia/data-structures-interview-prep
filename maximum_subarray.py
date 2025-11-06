@@ -1,3 +1,4 @@
+# Data Structure: Variables (running sum)
 def max_subarray(nums):
     max_sum = current_sum = nums[0]
     for num in nums[1:]:
@@ -6,3 +7,5 @@ def max_subarray(nums):
     return max_sum
 
 print(max_subarray([-2,1,-3,4,-1,2,1,-5,4]))
+# Why: No extra DS needed — running totals only.
+# Time: O(n), Space: O(1)
